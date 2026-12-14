@@ -1,0 +1,16 @@
+{
+  "name": "com.vtcong.assetbrowser",
+  "version": "0.1.0",
+  "displayName": "VTC Asset Browser",
+  "description": "Tim va tai asset CC0 (texture PBR, HDRI, model) tu Poly Haven va ambientCG ngay trong Unity, tu tao Material URP. Nhap file ZIP cua Kenney. Chi chay trong Editor.",
+  "unity": "2022.3",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vtcong2299/VTC_AssetBrowser.git"
+  },
+  "author": {
+    "name": "vtcong2299",
+    "url": "https://github.com/vtcong2299"
+  },
+  "keywords": ["asset", "cc0", "texture", "pbr", "hdri", "poly haven", "ambientcg", "kenney"]
+}
